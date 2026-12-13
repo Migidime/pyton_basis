@@ -1,0 +1,6 @@
+print(f"{12 + 3}")
+print(f"{12 - 3}")
+print(f"{12 * 3}")
+print(f"{12 / 3}")
+print(f"{12 // 3}")
+print(f"{12 % 3}")
