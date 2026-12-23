@@ -1,0 +1,1 @@
+#als je self vergeet bij de eerste parameter dan weet hij niet wat in de parameter in moet gaan
